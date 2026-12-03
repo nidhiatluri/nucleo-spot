@@ -117,7 +117,10 @@ st.sidebar.caption("AI-powered genomics research and learning")
 page = st.sidebar.radio("Navigate", PAGES)
 st.sidebar.markdown("---")
 st.sidebar.caption(EDU_NOTE)
-
+st.sidebar.markdown(
+    "**Owner & creator: Nidhi Atluri**  \n"
+    "[Live website](https://nucleo-spot-hrvzgurr9xsrkbksvyemut.streamlit.app/)  \n"
+    "[GitHub: nidhiatluri](https://github.com/nidhiatluri)")
 
 # ---------- page 1 ----------
 def page_home():
